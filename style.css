@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=BBH+Bogle&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet"');
+
+.font-deca{
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.font-bbh{
+    font-family: "BBH Bogle", sans-serif;
+}
+.font-bbh2{
+    font-family: "BBH Bartle", sans-serif;
+}
