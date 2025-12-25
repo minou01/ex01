@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIZA</title>
+  <link rel="icon" href="assets/icon.ico">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="funcs.js"></script>
+
+</head>
+<body class="bg-[#FAF3E1]">
+
+
+
+  <header class="bg-[#F5E7C6] sm:py-6 py-4 ">
+          <div class="flex justify-between ">
+            
+            <div>
+              <button class="bg-[#000000] px-4 py-1.5 mx-5  rounded-2xl shadow-lg active:scale-90 duration-100 sm:w-12 sm:h-11 w-12 h-9"><img class="invert" src="https://i.ibb.co/R4szNQHr/home.png"></button>
+            </div>
+            
+            
+            
+            <div>
+              <button class="bg-[#ffffff] px-4 py-1.5      text-[15px] sm:text-[20px] rounded-2xl font-deca font-semibold shadow-lg active:scale-90 duration-100 text-[#FF6D1F] sm:w-12 sm:h-11 w-12 h-9">?</button>
+              <button class="bg-[#FF6D1F] px-4 py-1.5 mx-5 text-[15px] sm:text-[20px]  rounded-2xl font-deca font-semibold shadow-lg active:scale-90 duration-100 text-black  sm:h-11 h-9">Contact us</button>
+            </div>
+
+
+          </div>
+        
+  </header>
+
+
+
+<!--primary-->
+
+  <div class="mb-20">
+    <div class="flex flex-col lg:flex-row items-center justify-center mt-[100px]">
+      <img src="assets/primary.png" class="w-11/12 sm:w-[600px]">
+      <div class="flex flex-col ">
+        <p class="max-lg:text-center font-bbh2 max-lg:mt-9 sm:text-xl ">Want to see some <a class="text-[#FF6D1F]">cool</a> things ?</p>
+        <p class="max-lg:text-center lg:ml-5 font-bbh2 mt-2 text-xs sm:text-lg">Welcome <a class="text-[#FF6D1F]">here</a></p>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+<!--title-->
+  <h1 class="hidden text-[#222222] sm:text-[50px] text-[35px] text-center mt-12 font-deca mb-12 mr-2 ml-2"  >
+    hey , chose your categorie :
+  </h1>
+
+
+<!--list-buttons-->
+    <div class=" flex justify-center gap-5 font-bbh  mb-11 ">
+        <button id="food-bowl" class="food-bowl text-[#FF6D1F] bg-[#F5E7C6] px-5 py-1.5 rounded-2xl shadow-md shadow-[#F5E7C6] duration-150 hover:scale-110 active:scale-110 sm:text-3xl text-xl"  onclick="toggleMenu('food')">Food bowl's</button>
+        <button id="fast-food" class="fast-food text-white bg-[#F5E7C6] px-5 py-1.5 rounded-2xl shadow-md shadow-[#F5E7C6] duration-150 hover:scale-110 active:scale-110 sm:text-3xl text-xl" onclick="toggleMenu('fast')" >Fast Food</button>
+    </div>
+
+
+ <!--object-list-->
+ <div class=" ">
+    <div id="gen-list1" class="gen-list1 font-deca  sm:text-2xl text-lg font-bold flex justify-center  mb-20 flex-wrap ">
+    </div>
+    <div id="gen-list2" class="gen-list2 font-deca  sm:text-2xl text-lg font-bold justify-center mb-20 flex-wrap hidden ">
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+<!--popup-->
+ <div id="popup" class="popup  fixed bottom-5 sm:w-64 w-52 m-5 right-0 text-[10px] sm:text-[15px] py-10 rounded-xl drop-shadow-lg shadow-[#000000] bg-[#ffffff92]  duration-300 opacity-0" onclick="removepop()">
+    <div>
+     <img class="w-52 sm:w-full" src="assets/fries.png">
+     <p class="font-bbh2 text-center text-black mt-2 ">Want free <a class="text-[#FF6D1F] "> fries </a> also ??</p>
+    </div>
+ </div>
+
+<!--finish-->
+  <div>
+    <div class="bg-[#F5E7C6] p-10 flex justify-around font-deca items-center text-center text-[#222222]">
+
+      <div>
+       <p>aminou</p>
+       <p>@2026</p>
+       <p>All rights reserved</p>
+      </div>
+
+      <div>
+        <p>Number : 0765432198</p>
+        <p>email : aminchatabi01@gmail.com</p>
+  
+      </div>
+
+      <div>
+        <p>Instagram</p>
+        <p>Facebook</p>
+        <p>Telegram</p>
+      </div>
+
+    </div>
+  </div>
+
+<script src="items.js"></script>
+</body>
+</html>
